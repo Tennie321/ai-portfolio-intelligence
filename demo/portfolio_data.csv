@@ -1,0 +1,9 @@
+client,industry,mrr,arr,acv,margin,gross_profit,growth_rate,nps,churn_risk,tenure_months,segment,health_score
+Quantum Retail Technologies,E-commerce,32000.0,384000.0,384000.0,55.0,211200.0,18.7,80.0,Low,46,Star,100
+Nexus Digital Agency,Digital Marketing,28500.0,342000.0,342000.0,58.0,198360.0,12.5,72.0,Low,42,Star,100
+BrightPath Consulting,Management Consulting,22000.0,264000.0,264000.0,62.0,163680.0,8.3,68.0,Low,40,Star,100
+Pinnacle Financial Advisors,Finance,19500.0,234000.0,234000.0,65.0,152100.0,15.2,75.0,Low,39,Star,100
+Meridian Health Group,Healthcare,18500.0,222000.0,222000.0,48.0,106560.0,-2.1,55.0,Medium,37,Dog,76.3
+Solstice E-Commerce,E-commerce,15000.0,180000.0,180000.0,45.0,81000.0,-5.5,60.0,Medium,30,Dog,72.8
+Atlas Construction Group,Construction,12000.0,144000.0,144000.0,38.0,54720.0,-12.0,42.0,High,29,Dog,57.1
+Legacy Realty Partners,Real Estate,10500.0,126000.0,126000.0,42.0,52920.0,-8.8,45.0,High,26,Dog,58.5

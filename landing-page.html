@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Agency Portfolio & Revenue Intelligence Dashboard</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:#0a0a0f; color:#e0e0e0; line-height:1.6; overflow-x:hidden; }
+.animated-bg { position:fixed; top:0; left:0; width:100%; height:100%; z-index:-1; background:linear-gradient(135deg,#0a0a0f 0%,#0f1a0f 25%,#0a0a1a 50%,#0f0a1a 75%,#0a0a0f 100%); background-size:400% 400%; animation:gradientShift 15s ease infinite; }
+@keyframes gradientShift { 0%{background-position:0% 50%} 50%{background-position:100% 50%} 100%{background-position:0% 50%} }
+.container { max-width:1100px; margin:0 auto; padding:20px; }
+.hero { text-align:center; padding:60px 20px 40px; }
+.hero h1 { font-size:3em; font-weight:800; background:linear-gradient(135deg,#22c55e,#3b82f6,#8b5cf6); -webkit-background-clip:text; -webkit-text-fill-color:transparent; margin-bottom:12px; }
+.hero p { font-size:1.2em; color:#999; max-width:700px; margin:0 auto; }
+.hero .subtitle { color:#666; font-size:0.95em; margin-top:6px; }
+.cta-row { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin:24px 0; }
+.cta-primary { display:inline-block; background:linear-gradient(135deg,#22c55e,#3b82f6); color:#000; padding:14px 32px; border-radius:8px; text-decoration:none; font-weight:700; font-size:1.1em; transition:transform 0.2s,box-shadow 0.2s; }
+.cta-primary:hover { transform:translateY(-2px); box-shadow:0 4px 20px rgba(34,197,94,0.3); }
+.cta-secondary { display:inline-block; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.15); color:#e0e0e0; padding:14px 32px; border-radius:8px; text-decoration:none; font-weight:600; font-size:1.1em; transition:background 0.2s; }
+.cta-secondary:hover { background:rgba(255,255,255,0.1); }
+.pricing { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin:32px 0; }
+.pricing-card { background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); border-radius:12px; padding:24px; text-align:center; min-width:200px; flex:1; max-width:280px; transition:border-color 0.2s,transform 0.2s; }
+.pricing-card:hover { border-color:rgba(34,197,94,0.3); transform:translateY(-4px); }
+.pricing-card.featured { border-color:rgba(34,197,94,0.4); background:rgba(34,197,94,0.05); }
+.pricing-card .name { font-size:1.1em; color:#888; margin-bottom:4px; }
+.pricing-card .price { font-size:2.8em; font-weight:800; background:linear-gradient(135deg,#22c55e,#3b82f6); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+.pricing-card .desc { color:#777; font-size:0.85em; margin:8px 0; }
+.pricing-card .buy-btn { display:inline-block; background:linear-gradient(135deg,#22c55e,#3b82f6); color:#000; padding:8px 24px; border-radius:6px; text-decoration:none; font-weight:600; margin-top:8px; font-size:0.95em; }
+.pricing-card .buy-btn:hover { opacity:0.9; }
+.features { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:16px; margin:32px 0; }
+.feature-card { background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:10px; padding:20px; transition:border-color 0.2s; }
+.feature-card:hover { border-color:rgba(59,130,246,0.3); }
+.feature-card .icon { font-size:2em; margin-bottom:8px; }
+.feature-card h3 { font-size:1.1em; margin-bottom:6px; color:#f0f0f0; }
+.feature-card p { font-size:0.9em; color:#888; }
+.section-title { text-align:center; font-size:2em; font-weight:700; margin:40px 0 16px; background:linear-gradient(135deg,#22c55e,#3b82f6); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+.section-subtitle { text-align:center; color:#888; margin-bottom:24px; }
+.output-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:12px; margin:24px 0; }
+.output-card { background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:8px; padding:16px; text-align:center; }
+.output-card .format { font-size:1.4em; font-weight:700; color:#3b82f6; }
+.output-card .desc { font-size:0.85em; color:#888; }
+.faq { max-width:800px; margin:32px auto; }
+.faq details { margin:8px 0; padding:12px 16px; background:rgba(255,255,255,0.02); border:1px solid rgba(255,255,255,0.06); border-radius:8px; }
+.faq summary { cursor:pointer; font-weight:600; color:#ccc; }
+.faq p { margin-top:8px; color:#999; font-size:0.9em; }
+.tech-stack { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin:16px 0; }
+.tech-badge { background:rgba(59,130,246,0.1); border:1px solid rgba(59,130,246,0.2); color:#60a5fa; padding:6px 14px; border-radius:20px; font-size:0.85em; }
+.email-capture { text-align:center; background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:12px; padding:32px; margin:32px 0; }
+.email-capture h3 { margin-bottom:8px; font-size:1.4em; }
+.email-capture p { color:#888; margin-bottom:16px; }
+.email-capture input[type=email] { background:#1a1a2e; border:1px solid #333; color:#e0e0e0; padding:10px 16px; border-radius:6px; font-size:1em; width:300px; max-width:100%; }
+.email-capture button { background:linear-gradient(135deg,#22c55e,#3b82f6); color:#000; border:none; padding:10px 24px; border-radius:6px; font-weight:600; cursor:pointer; margin-left:8px; font-size:1em; }
+.email-capture button:hover { opacity:0.9; }
+footer { text-align:center; padding:24px; color:#555; font-size:0.85em; }
+@media(max-width:600px) { .hero h1{font-size:2em} .pricing-card{min-width:100%} }
+</style>
+</head>
+<body>
+<div class="animated-bg"></div>
+<div class="container">
+
+<div class="hero">
+    <h1>📊 Portfolio Intelligence Dashboard</h1>
+    <p>Analyze your client portfolio, forecast revenue, identify at-risk accounts, and surface growth opportunities — all from a single Python CLI tool.</p>
+    <div class="subtitle">No dependencies. No API keys. No cloud setup.</div>
+    <div class="cta-row">
+        <a href="#" class="cta-primary">🚀 Buy Now — $37</a>
+        <a href="https://github.com/Tennie321/ai-portfolio-intelligence" class="cta-secondary">📖 View on GitHub</a>
+    </div>
+</div>
+
+<h2 class="section-title">💰 Pricing</h2>
+<p class="section-subtitle">Choose the tier that fits your agency</p>
+<div class="pricing">
+    <div class="pricing-card">
+        <div class="name">Standalone</div>
+        <div class="price">$14</div>
+        <div class="desc">Single user license. Full source code. Unlimited reports.</div>
+        <a href="#" class="buy-btn">Buy $14</a>
+    </div>
+    <div class="pricing-card featured">
+        <div class="name">🔥 Revenue Bundle</div>
+        <div class="price">$37</div>
+        <div class="desc">All 6 revenue tools: Portfolio + Forecasting + Pricing + Churn + Upsell + Value Ladder. <strong>36% off $58</strong></div>
+        <a href="#" class="buy-btn">Buy $37</a>
+    </div>
+    <div class="pricing-card">
+        <div class="name">Agency License</div>
+        <div class="price">$97</div>
+        <div class="desc">Unlimited users. White-label output. Priority support. Commercial use.</div>
+        <a href="#" class="buy-btn">Buy $97</a>
+    </div>
+</div>
+
+<h2 class="section-title">🛠️ What It Does</h2>
+<p class="section-subtitle">One command analyzes your entire client portfolio</p>
+<div class="features">
+    <div class="feature-card">
+        <div class="icon">📈</div>
+        <h3>Concentration Analysis</h3>
+        <p>Herfindahl-Hirschman Index (HHI) measures revenue concentration risk. See if you're over-dependent on top clients.</p>
+    </div>
+    <div class="feature-card">
+        <div class="icon">🔮</div>
+        <h3>Revenue Forecasting</h3>
+        <p>Weighted-average growth rate projects MRR 12 months forward. Quarterly breakdowns included.</p>
+    </div>
+    <div class="feature-card">
+        <div class="icon">🏆</div>
+        <h3>Client Segmentation</h3>
+        <p>BCG Matrix: Stars, Cash Cows, Question Marks, Dogs. Know which clients to invest in vs restructure.</p>
+    </div>
+    <div class="feature-card">
+        <div class="icon">⚠️</div>
+        <h3>Churn Risk Scoring</h3>
+        <p>High/Medium/Low risk flags per client. Combined at-risk MRR percentage. Retention priority list.</p>
+    </div>
+    <div class="feature-card">
+        <div class="icon">💡</div>
+        <h3>Opportunity Gap Analysis</h3>
+        <p>Identifies revenue at risk from churn, low-margin clients, and stagnant accounts. Actionable recommendations.</p>
+    </div>
+    <div class="feature-card">
+        <div class="icon">🏥</div>
+        <h3>Health Score Engine</h3>
+        <p>0-100 composite score per client: NPS (30%) + Growth (40%) + Margins (25%) + Churn Risk (5%).</p>
+    </div>
+    <div class="feature-card">
+        <div class="icon">🏢</div>
+        <h3>Industry Breakdown</h3>
+        <p>Revenue by industry vertical. See which sectors drive your business and where to diversify.</p>
+    </div>
+    <div class="feature-card">
+        <div class="icon">🔍</div>
+        <h3>Top-5 Concentration</h3>
+        <p>Percentage of total MRR from top 5 clients. Critical dependency metric for agency valuation.</p>
+    </div>
+</div>
+
+<h2 class="section-title">📁 Output Formats</h2>
+<p class="section-subtitle">Use the data however you need</p>
+<div class="output-grid">
+    <div class="output-card"><div class="format">HTML</div><div class="desc">Styled dark-themed dashboard with charts, tables, and pricing cards. Ready to share with stakeholders.</div></div>
+    <div class="output-card"><div class="format">Markdown</div><div class="desc">Clean formatted report. Paste into Notion, Confluence, or Google Docs.</div></div>
+    <div class="output-card"><div class="format">CSV</div><div class="desc">Client-level data export. Import into Excel, Google Sheets, or your BI tool.</div></div>
+    <div class="output-card"><div class="format">JSON</div><div class="desc">Machine-readable chart data. Feed into dashboards, APIs, or visualization tools.</div></div>
+</div>
+
+<h2 class="section-title">⚡ Tech Specs</h2>
+<div class="tech-stack">
+    <span class="tech-badge">Python 3.7+</span>
+    <span class="tech-badge">Zero Dependencies</span>
+    <span class="tech-badge">CSV Input</span>
+    <span class="tech-badge">Interactive Mode</span>
+    <span class="tech-badge">Batch Mode</span>
+    <span class="tech-badge">Sample Dataset</span>
+    <span class="tech-badge">macOS / Linux / Windows</span>
+</div>
+
+<h2 class="section-title">🚀 Quick Start</h2>
+<div class="feature-card" style="max-width:700px;margin:0 auto;font-family:monospace;font-size:0.9em">
+    <p style="color:#22c55e"># Run with sample data (8 clients, 8 industries)</p>
+    <p style="color:#e0e0e0">python3 portfolio_intelligence_dashboard.py --sample</p>
+    <br>
+    <p style="color:#22c55e"># Run with your own client data</p>
+    <p style="color:#e0e0e0">python3 portfolio_intelligence_dashboard.py --input clients.csv</p>
+    <br>
+    <p style="color:#22c55e"># Specify output directory</p>
+    <p style="color:#e0e0e0">python3 portfolio_intelligence_dashboard.py --sample --output-dir ./reports</p>
+</div>
+
+<h2 class="section-title">❓ FAQ</h2>
+<div class="faq">
+    <details><summary>What data do I need to provide?</summary><p>Just a CSV file with client name, industry, MRR, margins, NPS, growth rate, start date, and churn risk. A sample file is included with the purchase.</p></details>
+    <details><summary>What is HHI and why does it matter?</summary><p>The Herfindahl-Hirschman Index measures revenue concentration. Below 1500 = diversified. 1500-2500 = moderately concentrated. Above 2500 = highly concentrated (dangerous single-client dependency).</p></details>
+    <details><summary>How does the Health Score work?</summary><p>Composite of NPS (30% weight), growth rate (40%), margins (25%), and churn risk (5%). Scores range 0-100. 70+ = healthy, 40-69 = needs attention, below 40 = critical.</p></details>
+    <details><summary>What are the segments?</summary><p><strong>Stars</strong> (high growth + high margin) — invest more. <strong>Cash Cows</strong> (stable + profitable) — protect. <strong>Question Marks</strong> (growing but low margin) — optimize. <strong>Dogs</strong> (declining) — restructure or sunset.</p></details>
+    <details><summary>Can I use this for multiple agencies?</summary><p>Standalone license covers one agency. The Agency License ($97) covers unlimited users and clients, with white-label output.</p></details>
+    <details><summary>Does it require any API keys or cloud services?</summary><p>Zero. No dependencies, no API keys, no cloud accounts. Works offline. Pure Python.</p></details>
+</div>
+
+<div class="email-capture">
+    <h3>📬 Get the Revenue Bundle</h3>
+    <p>6 tools — Portfolio Intelligence, Pricing Optimizer, Churn Predictor, Value Ladder, Upsell Engine, + Revenue Forecasting. All for $37.</p>
+    <div>
+        <form onsubmit="alert('🚀 Thanks! This is a demo landing page. Email capture coming soon. To purchase, contact the developer.')">
+            <input type="email" placeholder="your@email.com" required>
+            <button type="submit">Get Bundle →</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 AI Revenue Toolkit | AI Agency Portfolio & Revenue Intelligence Dashboard v1.0.0</p>
+    <p style="margin-top:4px">Part of the <a href="https://tennie321.github.io/ai-revenue-toolkit/" style="color:#3b82f6">AI Revenue Toolkit</a> bundle</p>
+</footer>
+
+</div>
+</body>
+</html>

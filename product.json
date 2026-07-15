@@ -1,0 +1,44 @@
+{
+  "product": {
+    "name": "AI Agency Portfolio & Revenue Intelligence Dashboard",
+    "version": "1.0.0",
+    "type": "CLI Tool",
+    "standalone_price": 14,
+    "bundle_price": 37,
+    "agency_price": 97,
+    "description": "Python CLI tool that analyzes client portfolios, revenue concentration, profitability, growth trends, and surfaces actionable growth opportunities. Includes HHI concentration analysis, revenue forecasting, client segmentation (Stars/Cash Cows/Question Marks/Dogs), churn risk scoring, and revenue gap analysis.",
+    "features": [
+      "Portfolio composition & concentration analysis (Herfindahl-Hirschman Index)",
+      "Revenue forecasting (linear trend + weighted-average growth projection)",
+      "Profitability breakdown by client, industry, and service line",
+      "Client segmentation: Stars, Cash Cows, Question Marks, Dogs",
+      "Revenue gap / opportunity sizing with actionable recommendations",
+      "MRR stability & churn risk scoring (High/Medium/Low)",
+      "Client-level health scores (0-100 composite)",
+      "Styled HTML dashboard + Markdown report + CSV data export + JSON chart data",
+      "Interactive mode with 8-client sample dataset included",
+      "Zero dependencies, works with Python 3.7+",
+      "CSV input for real agency data"
+    ],
+    "includes": [
+      "2026-07-14_ai_portfolio_intelligence_dashboard.py (38KB, full source)",
+      "Sample dataset (8 agency clients across 8 industries)",
+      "HTML dashboard with dark theme and pricing cards",
+      "Markdown summary report",
+      "CSV client data export",
+      "JSON chart data for visualization"
+    ],
+    "output_formats": ["HTML", "Markdown", "CSV", "JSON"],
+    "frameworks": {
+      "concentration": "HHI (Herfindahl-Hirschman Index)",
+      "segmentation": "BCG Matrix (Stars, Cash Cows, Question Marks, Dogs)",
+      "health_scoring": "Composite: NPS (30%) + Growth (40%) + Margins (25%) + Churn Risk (5%)",
+      "forecasting": "Weighted-average growth rate, 12-month projection"
+    },
+    "pricing": {
+      "standalone": "$14 — Single user license",
+      "bundle": "$37 — Revenue Bundle (36% off $58) — includes all revenue tools",
+      "agency": "$97 — Full agency license, unlimited clients, white-label output"
+    }
+  }
+}

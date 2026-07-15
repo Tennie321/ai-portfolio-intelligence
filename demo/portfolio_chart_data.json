@@ -1,0 +1,226 @@
+{
+  "meta": {
+    "app": "AI Agency Portfolio & Revenue Intelligence Dashboard",
+    "version": "1.0.0",
+    "generated": "2026-07-14 21:01"
+  },
+  "overview": {
+    "total_clients": 8,
+    "total_mrr": 158000.0,
+    "total_arr": 1896000.0,
+    "avg_mrr": 19750.0,
+    "avg_margins": 51.6,
+    "avg_nps": 62.1,
+    "hhi": 1410.8,
+    "diversity_score": 85.9
+  },
+  "segments": {
+    "Star": {
+      "count": 4,
+      "mrr": 102000.0,
+      "pct": 64.6
+    },
+    "Cash Cow": {
+      "count": 0,
+      "mrr": 0,
+      "pct": 0.0
+    },
+    "Question Mark": {
+      "count": 0,
+      "mrr": 0,
+      "pct": 0.0
+    },
+    "Dog": {
+      "count": 4,
+      "mrr": 56000.0,
+      "pct": 35.4
+    }
+  },
+  "industries": {
+    "Digital Marketing": {
+      "count": 1,
+      "mrr": 28500.0,
+      "pct": 18.0
+    },
+    "Management Consulting": {
+      "count": 1,
+      "mrr": 22000.0,
+      "pct": 13.9
+    },
+    "Healthcare": {
+      "count": 1,
+      "mrr": 18500.0,
+      "pct": 11.7
+    },
+    "E-commerce": {
+      "count": 2,
+      "mrr": 47000.0,
+      "pct": 29.7
+    },
+    "Construction": {
+      "count": 1,
+      "mrr": 12000.0,
+      "pct": 7.6
+    },
+    "Finance": {
+      "count": 1,
+      "mrr": 19500.0,
+      "pct": 12.3
+    },
+    "Real Estate": {
+      "count": 1,
+      "mrr": 10500.0,
+      "pct": 6.6
+    }
+  },
+  "forecast": {
+    "weighted_avg_growth_rate": 6.8,
+    "current_mrr": 158000.0,
+    "forecast_mrr_12mo": 348317.55,
+    "quarterly": {
+      "Next Quarter": 192524.79,
+      "+2 Quarters": 234593.64,
+      "+3 Quarters": 285855.0,
+      "+4 Quarters": 348317.55
+    }
+  },
+  "clients": [
+    {
+      "name": "Quantum Retail Technologies",
+      "industry": "E-commerce",
+      "services": "Dev,Analytics",
+      "mrr": 32000.0,
+      "arr": 384000.0,
+      "acv": 384000.0,
+      "margins": 55.0,
+      "gross_profit": 211200.0,
+      "growth_rate": 18.7,
+      "nps": 80.0,
+      "churn_risk": "Low",
+      "tenure_months": 46,
+      "segment": "Star",
+      "health_score": 100
+    },
+    {
+      "name": "Nexus Digital Agency",
+      "industry": "Digital Marketing",
+      "services": "SEO,PPC,Content",
+      "mrr": 28500.0,
+      "arr": 342000.0,
+      "acv": 342000.0,
+      "margins": 58.0,
+      "gross_profit": 198360.0,
+      "growth_rate": 12.5,
+      "nps": 72.0,
+      "churn_risk": "Low",
+      "tenure_months": 42,
+      "segment": "Star",
+      "health_score": 100
+    },
+    {
+      "name": "BrightPath Consulting",
+      "industry": "Management Consulting",
+      "services": "Strategy,Ops",
+      "mrr": 22000.0,
+      "arr": 264000.0,
+      "acv": 264000.0,
+      "margins": 62.0,
+      "gross_profit": 163680.0,
+      "growth_rate": 8.3,
+      "nps": 68.0,
+      "churn_risk": "Low",
+      "tenure_months": 40,
+      "segment": "Star",
+      "health_score": 100
+    },
+    {
+      "name": "Pinnacle Financial Advisors",
+      "industry": "Finance",
+      "services": "Compliance,CRM",
+      "mrr": 19500.0,
+      "arr": 234000.0,
+      "acv": 234000.0,
+      "margins": 65.0,
+      "gross_profit": 152100.0,
+      "growth_rate": 15.2,
+      "nps": 75.0,
+      "churn_risk": "Low",
+      "tenure_months": 39,
+      "segment": "Star",
+      "health_score": 100
+    },
+    {
+      "name": "Meridian Health Group",
+      "industry": "Healthcare",
+      "services": "Compliance,Marketing",
+      "mrr": 18500.0,
+      "arr": 222000.0,
+      "acv": 222000.0,
+      "margins": 48.0,
+      "gross_profit": 106560.0,
+      "growth_rate": -2.1,
+      "nps": 55.0,
+      "churn_risk": "Medium",
+      "tenure_months": 37,
+      "segment": "Dog",
+      "health_score": 76.3
+    },
+    {
+      "name": "Solstice E-Commerce",
+      "industry": "E-commerce",
+      "services": "Shopify,Marketing",
+      "mrr": 15000.0,
+      "arr": 180000.0,
+      "acv": 180000.0,
+      "margins": 45.0,
+      "gross_profit": 81000.0,
+      "growth_rate": -5.5,
+      "nps": 60.0,
+      "churn_risk": "Medium",
+      "tenure_months": 30,
+      "segment": "Dog",
+      "health_score": 72.8
+    },
+    {
+      "name": "Atlas Construction Group",
+      "industry": "Construction",
+      "services": "CRM,Automation",
+      "mrr": 12000.0,
+      "arr": 144000.0,
+      "acv": 144000.0,
+      "margins": 38.0,
+      "gross_profit": 54720.0,
+      "growth_rate": -12.0,
+      "nps": 42.0,
+      "churn_risk": "High",
+      "tenure_months": 29,
+      "segment": "Dog",
+      "health_score": 57.1
+    },
+    {
+      "name": "Legacy Realty Partners",
+      "industry": "Real Estate",
+      "services": "Marketing,Automation",
+      "mrr": 10500.0,
+      "arr": 126000.0,
+      "acv": 126000.0,
+      "margins": 42.0,
+      "gross_profit": 52920.0,
+      "growth_rate": -8.8,
+      "nps": 45.0,
+      "churn_risk": "High",
+      "tenure_months": 26,
+      "segment": "Dog",
+      "health_score": 58.5
+    }
+  ],
+  "insights": [
+    "HEALTHY DIVERSIFICATION: Revenue is well distributed across clients.",
+    "CHURN WARNING: Over 30% of MRR is at medium-to-high churn risk. Urgent retention action needed.",
+    "GROWTH POSITIVE: 12-month forecast $348,318 MRR (+6.8% CAGR)."
+  ],
+  "findings": [
+    "$22,500 MRR at immediate risk from high-churn clients.",
+    "$22,500 MRR from low-margin clients (<45%). Margin improvement opportunity."
+  ]
+}

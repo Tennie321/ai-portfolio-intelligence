@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Agency Portfolio & Revenue Intelligence Dashboard</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif; background:#0a0a0f; color:#e0e0e0; line-height:1.6; }
+.container { max-width:1200px; margin:0 auto; padding:20px; }
+h1 { font-size:2.2em; background:linear-gradient(135deg,#22c55e,#3b82f6,#8b5cf6); -webkit-background-clip:text; -webkit-text-fill-color:transparent; margin-bottom:4px; }
+h2 { color:#f0f0f0; margin:24px 0 12px; border-bottom:1px solid #333; padding-bottom:6px; }
+.subtitle { color:#888; font-size:0.95em; margin-bottom:20px; }
+.card { background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:10px; padding:16px; margin:12px 0; }
+.metrics { display:grid; grid-template-columns:repeat(auto-fit,minmax(160px,1fr)); gap:12px; margin:12px 0; }
+.metric { background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.08); border-radius:8px; padding:12px; text-align:center; }
+.metric .label { font-size:0.8em; color:#888; }
+.metric .value { font-size:1.6em; font-weight:700; background:linear-gradient(135deg,#22c55e,#3b82f6); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+table { width:100%; border-collapse:collapse; margin:8px 0; font-size:0.9em; }
+th { text-align:left; padding:8px 6px; border-bottom:2px solid #333; color:#888; font-weight:600; text-transform:uppercase; font-size:0.75em; }
+td { padding:8px 6px; border-bottom:1px solid #222; }
+tr:hover td { background:rgba(255,255,255,0.03); }
+.pricing { display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin:16px 0; }
+.pricing-card { background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.1); border-radius:10px; padding:16px 20px; text-align:center; min-width:140px; }
+.pricing-card .price { font-size:1.8em; font-weight:700; background:linear-gradient(135deg,#22c55e,#3b82f6); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+.pricing-card .name { color:#888; font-size:0.85em; }
+.cta { display:inline-block; background:linear-gradient(135deg,#22c55e,#3b82f6); color:#000; padding:10px 24px; border-radius:6px; text-decoration:none; font-weight:600; margin:8px 0; }
+.cta:hover { opacity:0.9; }
+.faq details { margin:8px 0; padding:8px 12px; background:rgba(255,255,255,0.02); border-radius:6px; }
+.faq summary { cursor:pointer; font-weight:600; color:#ccc; }
+.faq p { margin-top:6px; color:#999; }
+footer { text-align:center; padding:20px; color:#555; font-size:0.85em; }
+</style>
+</head>
+<body>
+<div class="container">
+    <h1>📊 Portfolio Intelligence Dashboard</h1>
+    <div class="subtitle">AI Agency Portfolio & Revenue Intelligence Dashboard | Generated 2026-07-14 21:01</div>
+
+    <div class="pricing">
+        <div class="pricing-card"><div class="name">Standalone</div><div class="price">$14</div></div>
+        <div class="pricing-card"><div class="name">Revenue Bundle</div><div class="price">$37</div></div>
+        <div class="pricing-card"><div class="name">Agency License</div><div class="price">$97</div></div>
+    </div>
+
+    <h2>📈 Key Metrics</h2>
+    <div class="metrics">
+        <div class="metric"><div class="label">Total Clients</div><div class="value">8</div></div>
+        <div class="metric"><div class="label">Total MRR</div><div class="value">$158,000</div></div>
+        <div class="metric"><div class="label">Total ARR</div><div class="value">$1,896,000</div></div>
+        <div class="metric"><div class="label">Avg MRR/Client</div><div class="value">$19,750</div></div>
+        <div class="metric"><div class="label">Avg Margins</div><div class="value">51.6%</div></div>
+        <div class="metric"><div class="label">Avg NPS</div><div class="value">62.1</div></div>
+    </div>
+
+    
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:12px 0">
+        <div style="background:rgba(59,130,246,0.1);border:1px solid rgba(59,130,246,0.3);border-radius:8px;padding:12px;text-align:center">
+            <div style="font-size:0.8em;color:#888">Current MRR</div>
+            <div style="font-size:1.5em;font-weight:700;color:#3b82f6">$158,000</div>
+        </div>
+        <div style="background:rgba(34,197,94,0.1);border:1px solid rgba(34,197,94,0.3);border-radius:8px;padding:12px;text-align:center">
+            <div style="font-size:0.8em;color:#888">12-Mo Forecast</div>
+            <div style="font-size:1.5em;font-weight:700;color:#22c55e">$348,318</div>
+        </div>
+        <div style="background:rgba(234,179,8,0.1);border:1px solid rgba(234,179,8,0.3);border-radius:8px;padding:12px;text-align:center">
+            <div style="font-size:0.8em;color:#888">Growth Rate</div>
+            <div style="font-size:1.5em;font-weight:700;color:#eab308">+6.8%</div>
+        </div>
+        <div style="background:rgba(139,92,246,0.1);border:1px solid rgba(139,92,246,0.3);border-radius:8px;padding:12px;text-align:center">
+            <div style="font-size:0.8em;color:#888">Diversity Score</div>
+            <div style="font-size:1.5em;font-weight:700;color:#8b5cf6">85.9/100</div>
+        </div>
+    </div>
+
+    <h2>🔬 Concentration</h2>
+    <div class="card">
+        <p><strong>HHI Score:</strong> 1410.8 — Low (<1500)</p>
+        <p><strong>Diversity Score:</strong> 85.9/100</p>
+        <p><strong>Top 5 Concentration:</strong> 76.3% of total MRR</p>
+    </div>
+
+    <h2>🏆 Top 5 Clients</h2>
+    <table>
+        <tr><th>Rank</th><th>Client</th><th>Industry</th><th style="text-align:right">MRR</th><th>Segment</th><th>Health</th></tr>
+        
+        <tr>
+            <td>#1</td>
+            <td style="font-weight:600">Quantum Retail Technologies</td>
+            <td>E-commerce</td>
+            <td style="text-align:right">$32,000</td>
+            <td style="text-align:right">Star</td>
+            <td style="text-align:center">100/100</td>
+        </tr>
+        <tr>
+            <td>#2</td>
+            <td style="font-weight:600">Nexus Digital Agency</td>
+            <td>Digital Marketing</td>
+            <td style="text-align:right">$28,500</td>
+            <td style="text-align:right">Star</td>
+            <td style="text-align:center">100/100</td>
+        </tr>
+        <tr>
+            <td>#3</td>
+            <td style="font-weight:600">BrightPath Consulting</td>
+            <td>Management Consulting</td>
+            <td style="text-align:right">$22,000</td>
+            <td style="text-align:right">Star</td>
+            <td style="text-align:center">100/100</td>
+        </tr>
+        <tr>
+            <td>#4</td>
+            <td style="font-weight:600">Pinnacle Financial Advisors</td>
+            <td>Finance</td>
+            <td style="text-align:right">$19,500</td>
+            <td style="text-align:right">Star</td>
+            <td style="text-align:center">100/100</td>
+        </tr>
+        <tr>
+            <td>#5</td>
+            <td style="font-weight:600">Meridian Health Group</td>
+            <td>Healthcare</td>
+            <td style="text-align:right">$18,500</td>
+            <td style="text-align:right">Dog</td>
+            <td style="text-align:center">76.3/100</td>
+        </tr>
+    </table>
+
+    <h2>📊 Segment Breakdown</h2>
+    <div class="card">
+        <div style="margin:8px 0">
+            <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+                <span style="font-weight:600">Star</span>
+                <span>4 clients | $102,000 | 64.6%</span>
+            </div>
+            <div style="background:#333;border-radius:4px;height:20px;overflow:hidden">
+                <div style="background:linear-gradient(90deg,#22c55e,#3b82f6);width:64.6%;height:100%;border-radius:4px"></div>
+            </div>
+        </div>
+        <div style="margin:8px 0">
+            <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+                <span style="font-weight:600">Cash Cow</span>
+                <span>0 clients | $0 | 0.0%</span>
+            </div>
+            <div style="background:#333;border-radius:4px;height:20px;overflow:hidden">
+                <div style="background:linear-gradient(90deg,#22c55e,#3b82f6);width:0.0%;height:100%;border-radius:4px"></div>
+            </div>
+        </div>
+        <div style="margin:8px 0">
+            <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+                <span style="font-weight:600">Question Mark</span>
+                <span>0 clients | $0 | 0.0%</span>
+            </div>
+            <div style="background:#333;border-radius:4px;height:20px;overflow:hidden">
+                <div style="background:linear-gradient(90deg,#22c55e,#3b82f6);width:0.0%;height:100%;border-radius:4px"></div>
+            </div>
+        </div>
+        <div style="margin:8px 0">
+            <div style="display:flex;justify-content:space-between;margin-bottom:4px">
+                <span style="font-weight:600">Dog</span>
+                <span>4 clients | $56,000 | 35.4%</span>
+            </div>
+            <div style="background:#333;border-radius:4px;height:20px;overflow:hidden">
+                <div style="background:linear-gradient(90deg,#22c55e,#3b82f6);width:35.4%;height:100%;border-radius:4px"></div>
+            </div>
+        </div></div>
+
+    <h2>⚠️ Churn Risk</h2>
+    <div class="card">
+        <p><strong>High Risk MRR:</strong> $22,500 (14.2%)</p>
+        <p><strong>Medium Risk MRR:</strong> $33,500</p>
+        <p><strong>Combined At Risk:</strong> 35.4% of total MRR</p>
+    </div>
+
+    <h2>🔮 Revenue Forecast</h2>
+    <div class="card">
+        <p><strong>Current MRR:</strong> $158,000</p>
+        <p><strong>12-Month Forecast:</strong> $348,318</p>
+        <p><strong>Next Quarter:</strong> $192,525</p><p><strong>+2 Quarters:</strong> $234,594</p><p><strong>+3 Quarters:</strong> $285,855</p><p><strong>+4 Quarters:</strong> $348,318</p>
+    </div>
+
+    <h2>💰 Revenue Gap / Opportunity</h2>
+    <div class="card">
+        <p><strong>At Risk:</strong> $22,500 MRR</p><p><strong>Low Margin:</strong> $22,500 MRR</p><p><strong>Stagnant:</strong> $0 MRR</p>
+    </div>
+
+    <h2>🏢 Industry Breakdown</h2>
+    <table>
+        <tr><th>Industry</th><th style="text-align:center">Clients</th><th style="text-align:right">MRR</th><th style="text-align:right">%</th><th style="text-align:right">Avg Margin</th></tr>
+        
+        <tr>
+            <td style="font-weight:500">E-commerce</td>
+            <td style="text-align:center">2</td>
+            <td style="text-align:right">$47,000</td>
+            <td style="text-align:right">29.7%</td>
+            <td style="text-align:right">50.0%</td>
+        </tr>
+        <tr>
+            <td style="font-weight:500">Digital Marketing</td>
+            <td style="text-align:center">1</td>
+            <td style="text-align:right">$28,500</td>
+            <td style="text-align:right">18.0%</td>
+            <td style="text-align:right">58.0%</td>
+        </tr>
+        <tr>
+            <td style="font-weight:500">Management Consulting</td>
+            <td style="text-align:center">1</td>
+            <td style="text-align:right">$22,000</td>
+            <td style="text-align:right">13.9%</td>
+            <td style="text-align:right">62.0%</td>
+        </tr>
+        <tr>
+            <td style="font-weight:500">Finance</td>
+            <td style="text-align:center">1</td>
+            <td style="text-align:right">$19,500</td>
+            <td style="text-align:right">12.3%</td>
+            <td style="text-align:right">65.0%</td>
+        </tr>
+        <tr>
+            <td style="font-weight:500">Healthcare</td>
+            <td style="text-align:center">1</td>
+            <td style="text-align:right">$18,500</td>
+            <td style="text-align:right">11.7%</td>
+            <td style="text-align:right">48.0%</td>
+        </tr>
+        <tr>
+            <td style="font-weight:500">Construction</td>
+            <td style="text-align:center">1</td>
+            <td style="text-align:right">$12,000</td>
+            <td style="text-align:right">7.6%</td>
+            <td style="text-align:right">38.0%</td>
+        </tr>
+        <tr>
+            <td style="font-weight:500">Real Estate</td>
+            <td style="text-align:center">1</td>
+            <td style="text-align:right">$10,500</td>
+            <td style="text-align:right">6.6%</td>
+            <td style="text-align:right">42.0%</td>
+        </tr>
+    </table>
+
+    <h2>📋 Complete Client Detail</h2>
+    <div style="overflow-x:auto">
+    <table>
+        <tr><th>Client</th><th>Industry</th><th style="text-align:right">MRR</th><th style="text-align:right">ARR</th><th style="text-align:right">Margin</th><th style="text-align:right">Growth</th><th style="text-align:center">NPS</th><th>Segment</th><th>Health</th><th>Risk</th></tr>
+        
+        <tr>
+            <td style="font-weight:600">Quantum Retail Technologies</td>
+            <td>E-commerce</td>
+            <td style="text-align:right">$32,000</td>
+            <td style="text-align:right">$384,000</td>
+            <td style="text-align:right">55.0%</td>
+            <td style="text-align:right;color:#22c55e">+18.7%</td>
+            <td style="text-align:center">80</td>
+            <td style="text-align:center"><span style="background:#22c55e;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">Star</span></td>
+            <td style="text-align:center"><span style="background:#22c55e;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">100</span></td>
+            <td style="text-align:center;color:#22c55e;font-weight:600">Low</td>
+        </tr>
+        <tr>
+            <td style="font-weight:600">Nexus Digital Agency</td>
+            <td>Digital Marketing</td>
+            <td style="text-align:right">$28,500</td>
+            <td style="text-align:right">$342,000</td>
+            <td style="text-align:right">58.0%</td>
+            <td style="text-align:right;color:#22c55e">+12.5%</td>
+            <td style="text-align:center">72</td>
+            <td style="text-align:center"><span style="background:#22c55e;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">Star</span></td>
+            <td style="text-align:center"><span style="background:#22c55e;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">100</span></td>
+            <td style="text-align:center;color:#22c55e;font-weight:600">Low</td>
+        </tr>
+        <tr>
+            <td style="font-weight:600">BrightPath Consulting</td>
+            <td>Management Consulting</td>
+            <td style="text-align:right">$22,000</td>
+            <td style="text-align:right">$264,000</td>
+            <td style="text-align:right">62.0%</td>
+            <td style="text-align:right;color:#22c55e">+8.3%</td>
+            <td style="text-align:center">68</td>
+            <td style="text-align:center"><span style="background:#22c55e;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">Star</span></td>
+            <td style="text-align:center"><span style="background:#22c55e;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">100</span></td>
+            <td style="text-align:center;color:#22c55e;font-weight:600">Low</td>
+        </tr>
+        <tr>
+            <td style="font-weight:600">Pinnacle Financial Advisors</td>
+            <td>Finance</td>
+            <td style="text-align:right">$19,500</td>
+            <td style="text-align:right">$234,000</td>
+            <td style="text-align:right">65.0%</td>
+            <td style="text-align:right;color:#22c55e">+15.2%</td>
+            <td style="text-align:center">75</td>
+            <td style="text-align:center"><span style="background:#22c55e;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">Star</span></td>
+            <td style="text-align:center"><span style="background:#22c55e;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">100</span></td>
+            <td style="text-align:center;color:#22c55e;font-weight:600">Low</td>
+        </tr>
+        <tr>
+            <td style="font-weight:600">Meridian Health Group</td>
+            <td>Healthcare</td>
+            <td style="text-align:right">$18,500</td>
+            <td style="text-align:right">$222,000</td>
+            <td style="text-align:right">48.0%</td>
+            <td style="text-align:right;color:#ef4444">-2.1%</td>
+            <td style="text-align:center">55</td>
+            <td style="text-align:center"><span style="background:#ef4444;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">Dog</span></td>
+            <td style="text-align:center"><span style="background:#22c55e;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">76.3</span></td>
+            <td style="text-align:center;color:#eab308;font-weight:600">Medium</td>
+        </tr>
+        <tr>
+            <td style="font-weight:600">Solstice E-Commerce</td>
+            <td>E-commerce</td>
+            <td style="text-align:right">$15,000</td>
+            <td style="text-align:right">$180,000</td>
+            <td style="text-align:right">45.0%</td>
+            <td style="text-align:right;color:#ef4444">-5.5%</td>
+            <td style="text-align:center">60</td>
+            <td style="text-align:center"><span style="background:#ef4444;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">Dog</span></td>
+            <td style="text-align:center"><span style="background:#22c55e;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">72.8</span></td>
+            <td style="text-align:center;color:#eab308;font-weight:600">Medium</td>
+        </tr>
+        <tr>
+            <td style="font-weight:600">Atlas Construction Group</td>
+            <td>Construction</td>
+            <td style="text-align:right">$12,000</td>
+            <td style="text-align:right">$144,000</td>
+            <td style="text-align:right">38.0%</td>
+            <td style="text-align:right;color:#ef4444">-12.0%</td>
+            <td style="text-align:center">42</td>
+            <td style="text-align:center"><span style="background:#ef4444;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">Dog</span></td>
+            <td style="text-align:center"><span style="background:#eab308;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">57.1</span></td>
+            <td style="text-align:center;color:#ef4444;font-weight:600">High</td>
+        </tr>
+        <tr>
+            <td style="font-weight:600">Legacy Realty Partners</td>
+            <td>Real Estate</td>
+            <td style="text-align:right">$10,500</td>
+            <td style="text-align:right">$126,000</td>
+            <td style="text-align:right">42.0%</td>
+            <td style="text-align:right;color:#ef4444">-8.8%</td>
+            <td style="text-align:center">45</td>
+            <td style="text-align:center"><span style="background:#ef4444;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">Dog</span></td>
+            <td style="text-align:center"><span style="background:#eab308;color:#000;padding:2px 8px;border-radius:4px;font-size:0.85em">58.5</span></td>
+            <td style="text-align:center;color:#ef4444;font-weight:600">High</td>
+        </tr>
+    </table>
+    </div>
+
+    <h2>💡 Insights</h2>
+    <div class="card"><div style="background:rgba(34,197,94,0.1);border-left:3px solid #22c55e;padding:8px 12px;margin:6px 0;border-radius:0 4px 4px 0">📊 HEALTHY DIVERSIFICATION: Revenue is well distributed across clients.</div>
+<div style="background:rgba(34,197,94,0.1);border-left:3px solid #22c55e;padding:8px 12px;margin:6px 0;border-radius:0 4px 4px 0">📊 CHURN WARNING: Over 30% of MRR is at medium-to-high churn risk. Urgent retention action needed.</div>
+<div style="background:rgba(34,197,94,0.1);border-left:3px solid #22c55e;padding:8px 12px;margin:6px 0;border-radius:0 4px 4px 0">📊 GROWTH POSITIVE: 12-month forecast $348,318 MRR (+6.8% CAGR).</div>
+</div>
+
+    <h2>🚨 Action Items</h2>
+    <div class="card"><div style="background:rgba(239,68,68,0.1);border-left:3px solid #ef4444;padding:8px 12px;margin:6px 0;border-radius:0 4px 4px 0">⚠️ $22,500 MRR at immediate risk from high-churn clients.</div>
+<div style="background:rgba(239,68,68,0.1);border-left:3px solid #ef4444;padding:8px 12px;margin:6px 0;border-radius:0 4px 4px 0">⚠️ $22,500 MRR from low-margin clients (<45%). Margin improvement opportunity.</div>
+</div>
+
+    <h2>❓ FAQ</h2>
+    <div class="faq">
+        <details><summary>What is HHI?</summary><p>The Herfindahl-Hirschman Index measures revenue concentration. Below 1500 = diversified. Above 2500 = highly concentrated (risk of single-client dependency).</p></details>
+        <details><summary>How is Health Score calculated?</summary><p>Weighted composite of NPS (30%), growth rate (40%), margins (25%), and churn risk (5%). 0-100 scale.</p></details>
+        <details><summary>What segments mean?</summary><p><strong>Stars</strong> (high growth + high margin) — invest. <strong>Cash Cows</strong> (stable + profitable) — protect. <strong>Question Marks</strong> (growing but low margin) — optimize. <strong>Dogs</strong> (declining) — restructure or sunset.</p></details>
+        <details><summary>How is the forecast calculated?</summary><p>Weighted-average growth rate projected monthly over 12 months. Uses each client's MRR as weight.</p></details>
+    </div>
+
+    <div style="text-align:center;margin:24px 0">
+        <a href="#" class="cta">🚀 Buy Now — $37</a>
+        <p style="color:#888;font-size:0.85em;margin-top:6px">Includes full Python source + unlimited reports</p>
+    </div>
+
+    <footer>© 2026 AI Revenue Toolkit | AI Agency Portfolio & Revenue Intelligence Dashboard v1.0.0</footer>
+</div>
+</body>
+</html>
